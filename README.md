@@ -19,7 +19,7 @@ Distributed systems, cloud-native architecture & AI-driven engineering
 
 I founded and run a cross-squad AI Guild, modeled on Spotify's org structure, that turns one-off AI wins into reusable skills, playbooks, and workflow standards.
 
-- **~60%** team productivity gain from shared AI skills, playbooks & workflows
+- **40%** drop in large-ticket delivery time from shared AI skills, playbooks & workflows
 - **30 → 18 days** average delivery time for L-size tickets
 
 ## Experience
