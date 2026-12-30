@@ -1,6 +1,6 @@
 # Sajal Suhane
 
-**Software Engineer at Goldman Sachs** · Tech Lead, 10-member team · Dallas, TX
+**Vice President & Tech Lead at Goldman Sachs** · 10-member team · Dallas, TX
 
 Distributed systems, cloud-native architecture & AI-driven engineering
 
@@ -24,7 +24,7 @@ I founded and run a cross-squad AI Guild, modeled on Spotify's org structure, th
 
 ## Experience
 
-- **Software Developer – Associate, Goldman Sachs** (Dec 2024 – Present): Led the Sybase IQ → Snowflake migration and architected its replacement platform, with Kubernetes-backed Spring Boot microservices and event-driven ingestion.
+- **Vice President & Tech Lead, Goldman Sachs** (Current; promoted from Associate, a role held since Dec 2024): Led the Sybase IQ → Snowflake migration and architected its replacement platform, with Kubernetes-backed Spring Boot microservices and event-driven ingestion.
 - **Software Developer – Analyst, Goldman Sachs** (Jun 2023 – Dec 2024): Built a reusable Spark → AWS Glue migration framework ($230K savings per workflow) and co-built an AI knowledge chatbot that cut support resolution from 5 hours to 1.
 - **Software Developer Intern, Goldman Sachs** (Jun 2022 – Aug 2022): Engineered core components of a distributed operational store processing 3B+ events/sec.
 - **Software Developer, University of Texas at Dallas** (Nov 2021 – May 2023): Automated cleaning and analysis of high-frequency biomedical sensor data from wearable devices.
