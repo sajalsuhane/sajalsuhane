@@ -44,6 +44,8 @@ I founded and run a cross-squad AI Guild, modeled on Spotify's org structure, th
 
 ## Publications
 
+- [Generative AI–enabled discovery of a CDK2-biased inhibitor for colorectal cancer](https://doi.org/10.21203/rs.3.rs-10223542/v1), *Research Square* (preprint), 2026
+- [Deep Edge-Aware Post-Processing for JPEG Enhancement: CNN-Based Artifact Reduction and Image Quality Restoration](https://doi.org/10.3991/ijoe.v22i08.62380), *iJOE*, 2026
 - [AI-Driven Optimization of Bio-Energy Systems: Models for Resource Assessment and Emission Reduction](https://ace.as-pub.com/index.php/ACE/article/view/5837), *Applied Chemical Engineering*, 2025
 - [Robolution: Real Time Predictive Analytics for Industrial Robots](https://www.researchgate.net/publication/355701550_Robolution_Real_Time_Predictive_Analytics_for_Industrial_Robots), *IJEAT*, 2020
 
