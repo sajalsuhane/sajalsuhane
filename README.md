@@ -24,8 +24,9 @@ I founded and run a cross-squad AI Guild, modeled on Spotify's org structure, th
 
 ## Experience
 
-- **Vice President & Tech Lead, Goldman Sachs** (Current; promoted from Associate, a role held since Dec 2024): Led the Sybase IQ → Snowflake migration and architected its replacement platform, with Kubernetes-backed Spring Boot microservices and event-driven ingestion.
-- **Software Developer – Analyst, Goldman Sachs** (Jun 2023 – Dec 2024): Built a reusable Spark → AWS Glue migration framework ($230K savings per workflow) and co-built an AI knowledge chatbot that cut support resolution from 5 hours to 1.
+- **Vice President & Tech Lead, Goldman Sachs** (Nov 2026 – Present): Lead AI initiatives and system design for a high-performance calculation platform, with a 10-member team.
+- **Associate & Tech Lead, Goldman Sachs** (Dec 2024 – Nov 2026): Led the Sybase IQ → Snowflake migration and architected its replacement platform, with Kubernetes-backed Spring Boot microservices and event-driven ingestion.
+- **Analyst, Goldman Sachs** (Jun 2023 – Dec 2024): Built a reusable Spark → AWS Glue migration framework ($230K savings per workflow) and co-built an AI knowledge chatbot that cut support resolution from 5 hours to 1.
 - **Software Developer Intern, Goldman Sachs** (Jun 2022 – Aug 2022): Engineered core components of a distributed operational store processing 3B+ events/sec.
 - **Software Developer, University of Texas at Dallas** (Nov 2021 – May 2023): Automated cleaning and analysis of high-frequency biomedical sensor data from wearable devices.
 
