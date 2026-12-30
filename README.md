@@ -1,107 +1,53 @@
+# Sajal Suhane
 
+**Software Engineer at Goldman Sachs** · Tech Lead, 10-member team · Dallas, TX
 
-# 🚀 Sajal Suhane - Distributed Systems & Data Engineering Enthusiast
+Distributed systems, cloud-native architecture & AI-driven engineering
 
-### 👋 Welcome to My GitHub Profile!
+[Portfolio](https://sajalsuhane.github.io/) · [Research & Projects](https://sajalsuhane.github.io/research) · [Resume](https://sajalsuhane.github.io/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/sajalsuhane/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=cma2gPQAAAAJ) · [ResearchGate](https://www.researchgate.net/scientific-contributions/Sajal-Suhane-2335180549) · [Twitter](https://twitter.com/SajalSuhane1998)
 
-I'm a passionate technologist with strong experience in **Distributed Systems, DAGs, Apache Spark, Data Availability, Lineage, Operational Stores, and SpringBoot APIs**. I enjoy building scalable, efficient systems and working with complex data workflows.
+## Impact
 
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/sajalsuhane/)&nbsp; [![Twitter](https://img.shields.io/twitter/url/https/twitter.com)](https://twitter.com/SajalSuhane1998) ![](https://Visitor-badge.glitch.me/badge?page_id=sajalsuahne.profileviews-badge)
+| Result | Work |
+| :--- | :--- |
+| **$1M+** annual cost savings | Sybase IQ → Snowflake migration |
+| **90%** less processing time | On-prem Spark → AWS Glue migration |
+| **135%** faster ingestions | Kubernetes-backed microservices |
+| **650%** faster query execution | Spring Boot + Snowflake platform |
 
----
+## AI Leadership
 
-## 🔧 Core Expertise
+I founded and run a cross-squad AI Guild, modeled on Spotify's org structure, that turns one-off AI wins into reusable skills, playbooks, and workflow standards.
 
-### Distributed Systems & Data Engineering
-- **Apache Spark**: Optimizing large-scale data processing pipelines
-- **DAGs (Directed Acyclic Graphs)**: Designing and implementing efficient workflows
-- **Data Lineage**: Tracking data origins and transformations
-- **Operational Stores**: Building systems for real-time data access
-- **Data Availability**: Ensuring data consistency and accessibility
+- **~60%** team productivity gain from shared AI skills, playbooks & workflows
+- **30 → 18 days** average delivery time for L-size tickets
 
-### Backend Development
-- **SpringBoot APIs**: RESTful services and microservices architecture
-- **Scalable Systems**: Designing for high availability and fault tolerance
+## Experience
 
-### Data Science & Machine Learning
-- **Deep Learning**: Exploring neural networks and advanced ML models
-- **Predictive Analytics**: Stock price prediction and decision-making systems
+- **Software Developer – Associate, Goldman Sachs** (Dec 2024 – Present): Led the Sybase IQ → Snowflake migration and architected its replacement platform, with Kubernetes-backed Spring Boot microservices and event-driven ingestion.
+- **Software Developer – Analyst, Goldman Sachs** (Jun 2023 – Dec 2024): Built a reusable Spark → AWS Glue migration framework ($230K savings per workflow) and co-built an AI knowledge chatbot that cut support resolution from 5 hours to 1.
+- **Software Developer Intern, Goldman Sachs** (Jun 2022 – Aug 2022): Engineered core components of a distributed operational store processing 3B+ events/sec.
+- **Software Developer, University of Texas at Dallas** (Nov 2021 – May 2023): Automated cleaning and analysis of high-frequency biomedical sensor data from wearable devices.
 
----
+**Education:** M.S. Computer Science, UT Dallas · B.E. Computer Science, SPPU
 
-## 💡 Current Focus
+## Technical Expertise
 
-🔭 **Working On**:
-- Advanced distributed systems for real-time data processing
-- Optimizing Spark jobs for large-scale datasets
-- Building robust data lineage solutions
+| Area | Skills |
+| :--- | :--- |
+| Languages | Java, Python, SQL, Scala, C++ |
+| Distributed Systems | Event-Driven Systems, High-Throughput Ingestion, Queues, Microservices |
+| Cloud & Infra | Kubernetes, AWS (Glue, S3, DynamoDB), Docker, CI/CD |
+| Big Data & Observability | Snowflake, Spark, Hadoop (HDFS, Hive, MapReduce), Kibana, Grafana, Prometheus |
+| AI & Developer Productivity | AI Guild Leadership, LLM Tooling, Prompt Engineering, AI-Assisted Migration, Reusable Skills & Playbooks |
 
-🌱 **Exploring**:
-- Cutting-edge distributed computing technologies
-- Innovative approaches to data availability challenges
-- Scalable operational data stores
+## Publications
 
----
-
-## 🛠️ Technical Stack
-
-### Distributed Systems & Big Data
-
-| Apache Spark | DAGs | Data Lineage | Operational Stores |
-| :---: | :---: | :---: | :---: |
-
-| Data Availability | Distributed Computing | Scalable Architectures | Real-time Processing |
-| :---: | :---: | :---: | :---: |
-
-### Backend & APIs
-
-| SpringBoot | RESTful APIs | Microservices | Java |
-| :---: | :---: | :---: | :---: |
-
-### Data Science & ML
-
-| Python | PyTorch | TensorFlow | Scikit-learn |
-| :---: | :---: | :---: | :---: |
-
-| Pandas | NumPy | Matplotlib | OpenCV |
-| :---: | :---: | :---: | :---: |
-
-### DevOps & Tools
-
-| GitHub | Google Colab | Flask | Kibana |
-| :---: | :---: | :---: | :---: |
-
-| SQL | Tableau | IBM ML | Data Analysis |
-| :---: | :---: | :---: | :---: |
+- [AI-Driven Optimization of Bio-Energy Systems: Models for Resource Assessment and Emission Reduction](https://ace.as-pub.com/index.php/ACE/article/view/5837), *Applied Chemical Engineering*, 2025
+- [Robolution: Real Time Predictive Analytics for Industrial Robots](https://www.researchgate.net/publication/355701550_Robolution_Real_Time_Predictive_Analytics_for_Industrial_Robots), *IJEAT*, 2020
 
 ---
 
-## 📊 GitHub Stats
+Happy to talk about platform, data, or infra roles. Reach me on [LinkedIn](https://www.linkedin.com/in/sajalsuhane/).
 
-![Sajal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sajalsuhane&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sajalsuhane&layout=compact&show_icons=true&theme=radical&langs_count=8)
-
----
-
-## 🎯 Let's Connect!
-
-💬 **Ask me about**: Distributed systems, Spark, data engineering, machine learning, or anything tech-related!
-
-📄 **Resume**: [View My CV](https://sajalsuhane.github.io/cv.html)
-
-🤵 **Portfolio**: [Explore My Work](https://sajalsuhane.github.io/)
-
-⚡ **Fun Fact**: The first computer "bug" was an actual insect found in a Harvard Mark II computer in 1947!
-
----
-
-## 🚀 Open to Collaboration
-
-I'm always excited to collaborate on interesting projects involving:
-- Distributed systems and data processing
-- Spark optimization and big data solutions
-- Machine learning and predictive analytics
-- Backend development and APIs
-
-Let's build something cool together! 💻✨
+⚡ **Fun fact:** The first computer "bug" was an actual insect found in a Harvard Mark II computer in 1947!
